@@ -1,0 +1,6 @@
+topstep-client-py==0.1.1
+httpx==0.28.1
+pydantic==2.13.4
+signalrcore==1.0.2
+websocket-client==1.9.0
+python-dotenv==1.2.2

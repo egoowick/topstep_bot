@@ -1,0 +1,40 @@
+# Secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+
+# Runtime state (contains trade history, account-derived info)
+state.json
+state.json.tmp
+*.tmp
+
+# Personal plans / local notes
+MONDAY_PLAN.md
+
+# Backtest output snapshots
+backtest_*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Test / lint caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
